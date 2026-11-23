@@ -3013,6 +3013,8 @@ for k, arr in MAP.items():
 
 [407. Trapping Rain Water II](Graphs/Dijkstra/407.%20Trapping%20Rain%20Water%20II/README.md)
 
+[4122. Earliest Signal Activation Times](Graphs/Dijkstra/4122.%20Earliest%20Signal%20Activation%20Times/)
+
 [743. Network Delay Time](Graphs/Dijkstra/743.%20Network%20Delay%20Time/README.md)
 
 [882. Reachable Nodes In Subdivided Graph](Graphs/Dijkstra/882.%20Reachable%20Nodes%20In%20Subdivided%20Graph/README.md)
