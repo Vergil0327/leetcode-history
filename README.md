@@ -696,6 +696,8 @@ for k, arr in MAP.items():
 
 [4059. Lexicographically Largest Power Array](Bit%20Manipulation/4059.%20Lexicographically%20Largest%20Power%20Array/)
 
+[4119. Minimum Set Bits in a Valid Integer](Bit%20Manipulation/4119.%20Minimum%20Set%20Bits%20in%20a%20Valid%20Integer/)
+
 [477. Total Hamming Distance](Bit%20Manipulation/477.%20Total%20Hamming%20Distance/README.md)
 
 [6189. Longest Subarray With Maximum Bitwise AND](Bit%20Manipulation/6189.%20Longest%20Subarray%20With%20Maximum%20Bitwise%20AND/README.md)
