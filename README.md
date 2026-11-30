@@ -1166,6 +1166,8 @@ for k, arr in MAP.items():
 
 [4123. Minimum Cost to Delete Array](1-D%20Dynamic%20Programming/4123.%20Minimum%20Cost%20to%20Delete%20Array/)
 
+[4127. Maximum Billboard Revenue](1-D%20Dynamic%20Programming/4127.%20Maximum%20Billboard%20Revenue/)
+
 [413. Arithmetic Slices](1-D%20Dynamic%20Programming/413.%20Arithmetic%20Slices/README.md)
 
 [416. Partition Equal Subset Sum](1-D%20Dynamic%20Programming/416.%20Partition%20Equal%20Subset%20Sum/README.md)
