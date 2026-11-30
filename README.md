@@ -2427,6 +2427,8 @@ for k, arr in MAP.items():
 
 [4017. Peaks in Array II](./Segment%20Tree/4017.%20Peaks%20in%20Array%20II)
 
+[4128. Weighted Range Sum Queries](Segment%20Tree/4128.%20Weighted%20Range%20Sum%20Queries/)
+
 [699. Falling Squares](Interval/699.%20Falling%20Squares/README.md)
 
 ## Sorting
