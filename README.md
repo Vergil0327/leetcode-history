@@ -2467,6 +2467,8 @@ for k, arr in MAP.items():
 
 [4. Median of Two Sorted Arrays](Sorting/4.%20Median%20of%20Two%20Sorted%20Arrays/README.md)
 
+[4142. Smallest Balanced Split Queries](Sorting/4142.%20Smallest%20Balanced%20Split%20Queries/)
+
 [442. Find All Duplicates in an Array](Sorting/442.%20Find%20All%20Duplicates%20in%20an%20Array/README.md)
 
 [539. Minimum Time Difference](Sorting/539.%20Minimum%20Time%20Difference/README.md)
