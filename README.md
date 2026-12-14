@@ -1170,6 +1170,8 @@ for k, arr in MAP.items():
 
 [413. Arithmetic Slices](1-D%20Dynamic%20Programming/413.%20Arithmetic%20Slices/README.md)
 
+[4141. Longest Subsequence With Prime Differences II](1-D%20Dynamic%20Programming/4141.%20Longest%20Subsequence%20With%20Prime%20Differences%20II/)
+
 [416. Partition Equal Subset Sum](1-D%20Dynamic%20Programming/416.%20Partition%20Equal%20Subset%20Sum/README.md)
 
 [467. Unique Substrings in Wraparound String](1-D%20Dynamic%20Programming/467.%20Unique%20Substrings%20in%20Wraparound%20String/)
