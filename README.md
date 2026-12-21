@@ -3645,6 +3645,8 @@ for k, arr in MAP.items():
 
 [4133. Longest Mirror Subsequence](2-D%20Dynamic%20Programming/4133.%20Longest%20Mirror%20Subsequence/)
 
+[4146. Maximum Score With Switching and Decay Penalties I](2-D%20Dynamic%20Programming/4146.%20Maximum%20Score%20With%20Switching%20and%20Decay%20Penalties%20I/)
+
 [44. Wildcard Matching](2-D%20Dynamic%20Programming/44.%20Wildcard%20Matching/README.md)
 
 [446. Arithmetic Slices II - Subsequence](2-D%20Dynamic%20Programming/446.%20Arithmetic%20Slices%20II%20-%20Subsequence/README.md)
